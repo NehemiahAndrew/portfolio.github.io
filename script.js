@@ -556,6 +556,8 @@ function initializePortfolioAnimations() {
                 });
             }
         
+        }
+
         // Add sophisticated micro-interactions
         const titleElement = item.querySelector('.portfolio-info h3');
         const categoryElement = item.querySelector('.portfolio-category');
