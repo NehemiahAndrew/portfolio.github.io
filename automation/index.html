@@ -1,82 +1,121 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Automation for Your Business | Nehemiah Technologies</title>
-<meta name="description" content="AI systems that answer customers and win you sales — even while you sleep. WhatsApp automation, websites and AI assistants for growing businesses.">
+<title>DeskBrim — AI Automation for Your Business | Nehemiah Technologies</title>
+<meta name="description" content="DeskBrim answers your WhatsApp customers in seconds, books appointments and follows up — even while you sleep.">
 <meta name="p:domain_verify" content="0fcb26516f1b39d1b13899f9e866fc14"/>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1E2JYCCK8C"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1E2JYCCK8C');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#0b1b33;background:#fff;line-height:1.6}
-a{text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font-weight:900;font-size:1.15rem;color:#0b1b33}.logo span{color:#f59e0b}
-.links a{color:#334155;margin:0 14px;font-weight:600}
-.btn{display:inline-block;background:#f59e0b;color:#111827;font-weight:800;padding:14px 26px;border-radius:12px;box-shadow:0 10px 24px rgba(245,158,11,.35)}
-.btn.alt{background:#fff;color:#0b1b33;border:2px solid #0b1b33;box-shadow:none}
-.hero{background:linear-gradient(135deg,#071a33,#0b2a52);color:#fff;border-radius:28px;padding:64px 48px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.eyebrow{color:#fbbf24;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
-h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.08;margin:14px 0}
-.hero p{color:#cbd5e1;font-size:1.15rem;max-width:34rem}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.phone{background:#0f2b1d;border:10px solid #111827;border-radius:36px;padding:18px;max-width:320px;margin:auto;box-shadow:0 30px 60px rgba(0,0,0,.45)}
-.phone h4{color:#fff;margin:0 0 12px}.msg{background:#fff;border-radius:14px;padding:10px 12px;margin:10px 0;font-size:.92rem}
-.msg.me{background:#dcf8c6;margin-left:36px}.msg small{display:block;color:#16a34a;font-weight:700}
-section{padding:64px 0 8px}h2{font-size:2rem;margin:0 0 10px}.sub{color:#475569;max-width:42rem}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
-.card{border:1px solid #e2e8f0;border-radius:20px;padding:28px;background:#f8fafc}.card h3{margin-top:0}
-.gain{color:#b45309;font-weight:700}
-.proof{background:#071a33;color:#fff;border-radius:24px;padding:40px;margin-top:56px}
-.proof .grid{margin-top:20px}.proof .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);color:#e2e8f0}.proof .card h3{color:#fff}
-ol li{margin:12px 0;font-size:1.05rem}
-.final{text-align:center;padding:72px 24px}.final h2{font-size:2.4rem}
-footer{color:#64748b;padding:32px 0 48px;border-top:1px solid #e2e8f0;margin-top:40px}
-@media(max-width:820px){.hero{grid-template-columns:1fr;padding:40px 24px}.grid{grid-template-columns:1fr}.links{display:none}}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0a1f3d;background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;letter-spacing:-.02em}.logo b{color:#e8930c}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#f5a623;color:#1a1200;font-weight:700;padding:13px 22px;border-radius:999px;font-size:.95rem}
+.btn.ghost{background:#fff;color:#0a1f3d;border:1.5px solid #d7dee9}
+nav .btn{padding:10px 18px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:44px 0 56px}
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#e8930c}
+h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.08;letter-spacing:-.03em;margin:14px 0 16px}
+.hero p{color:#4b5b73;font-size:1.08rem;max-width:30rem;margin:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.note{margin-top:16px;font-size:.85rem;color:#7a8799}
+/* --- Real phone + WhatsApp --- */
+.phone{width:min(330px,100%);margin:0 auto;background:#111;border-radius:44px;padding:11px;box-shadow:0 32px 64px rgba(10,31,61,.28),inset 0 0 0 2px #333}
+.screen{background:#ece5dd;border-radius:35px;overflow:hidden;display:flex;flex-direction:column}
+.status{background:#075e54;color:#fff;display:flex;justify-content:space-between;padding:7px 20px 3px;font-size:.68rem;font-weight:600}
+.wa-head{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:8px 14px 12px}
+.avatar{width:38px;height:38px;border-radius:50%;background:#f5a623;color:#1a1200;font-weight:800;display:grid;place-items:center;font-size:1rem;flex:none}
+.wa-head .who{flex:1;line-height:1.2}.wa-head .who b{font-size:.95rem;display:block}.wa-head .who span{font-size:.72rem;color:#bfe3db}
+.wa-head svg{width:20px;height:20px;fill:#fff;opacity:.92}
+.chat{padding:14px 12px 8px;background-image:radial-gradient(rgba(0,0,0,.045) 1px,transparent 1px);background-size:18px 18px}
+.day{text-align:center;margin-bottom:12px}.day span{background:#fff;color:#54656f;font-size:.66rem;font-weight:600;padding:4px 10px;border-radius:8px;box-shadow:0 1px 1px rgba(0,0,0,.12)}
+.bubble{max-width:82%;padding:7px 9px 5px;border-radius:9px;font-size:.83rem;line-height:1.42;color:#111b21;box-shadow:0 1px 1px rgba(0,0,0,.14);margin-bottom:8px;position:relative;clear:both}
+.in{background:#fff;float:left;border-top-left-radius:0}
+.out{background:#d9fdd3;float:right;border-top-right-radius:0}
+.meta{float:right;font-size:.62rem;color:#667781;margin:8px 0 0 10px;display:inline-flex;gap:3px;align-items:center}
+.meta svg{width:15px;height:11px;fill:#53bdeb}
+.clear{clear:both}
+.wa-input{display:flex;align-items:center;gap:8px;padding:8px 10px 14px}
+.field{flex:1;background:#fff;border-radius:999px;padding:10px 16px;color:#8696a0;font-size:.83rem;display:flex;justify-content:space-between;align-items:center}
+.field svg{width:18px;height:18px;fill:#8696a0}
+.mic{width:42px;height:42px;border-radius:50%;background:#00a884;display:grid;place-items:center;flex:none}
+.mic svg{width:20px;height:20px;fill:#fff}
+/* --- Sections --- */
+.features{border-top:1px solid #e8edf4;padding:44px 0 8px}
+.features h2,.steps h2{font-size:1.55rem;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:#4b5b73;margin:0;max-width:36rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.card{border:1px solid #e8edf4;border-radius:16px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1rem}.card p{margin:0;color:#4b5b73;font-size:.92rem}
+.card .k{font-size:.72rem;font-weight:700;letter-spacing:.12em;color:#e8930c;text-transform:uppercase;display:block;margin-bottom:10px}
+.steps{padding:36px 0 8px}
+.steps ol{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;padding:0;margin:20px 0 0;counter-reset:s}
+.steps li{color:#4b5b73;font-size:.94rem}.steps li b{color:#0a1f3d;display:block;margin-bottom:4px}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#0a1f3d;color:#fff;font-size:.8rem;font-weight:700;margin-bottom:10px}
+.final{background:#0a1f3d;color:#fff;border-radius:22px;text-align:center;padding:40px 24px;margin:44px 0 0}
+.final h2{margin:0 0 8px;font-size:1.7rem;letter-spacing:-.02em}.final p{color:#aebdd2;margin:0 auto;max-width:28rem}
+.final .cta{justify-content:center}
+footer{color:#7a8799;font-size:.86rem;padding:26px 0 40px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{font-weight:600;color:#0a1f3d}
+@media(max-width:820px){
+ .hero{grid-template-columns:1fr;gap:36px;padding:26px 0 40px}
+ .grid,.steps ol{grid-template-columns:1fr}
+ .features{padding-top:34px}
+ .cta .btn{flex:1;justify-content:center}
+ nav .btn{display:none}
+}
 </style></head><body><div class="wrap">
-<nav><a class="logo" href="/">Nehemiah <span>Technologies</span></a>
-<div class="links"><a href="#services">Services</a><a href="#proof">Work</a><a href="/">About Peace</a></div>
+<nav><a class="logo" href="/">Nehemiah <b>Technologies</b></a>
 <a class="btn" href="https://wa.me/2349021104515?text=Hi%20Nehemiah%2C%20I%20want%20to%20book%20a%20free%20automation%20call">Book a Free Call</a></nav>
 
 <header class="hero"><div>
-<div class="eyebrow">AI Automation for Businesses</div>
-<h1>We build AI systems that answer customers and win you sales — even while you sleep.</h1>
-<p>WhatsApp automation, websites and AI assistants for growing businesses. Missed messages mean missed money — your customers get answers in seconds, day or night.</p>
-<div class="cta"><a class="btn" href="https://wa.me/2349021104515?text=Hi%20Nehemiah%2C%20I%20want%20to%20book%20a%20free%20automation%20call">Book a Free Call</a>
-<a class="btn alt" href="https://wa.me/2349021104515?text=Hi%20Nehemiah%2C%20I%20want%20a%20free%20automation%20check%20for%20my%20business">Chat on WhatsApp</a></div>
+<div class="eyebrow">Meet DeskBrim</div>
+<h1>Your customers get answers in seconds — even while you sleep.</h1>
+<p>DeskBrim is our AI assistant for your WhatsApp. It answers enquiries, books appointments and follows up, so missed messages stop becoming missed money.</p>
+<div class="cta"><a class="btn" href="https://wa.me/2349021104515?text=Hi%20Nehemiah%2C%20I%20want%20DeskBrim%20for%20my%20business">Get DeskBrim</a>
+<a class="btn ghost" href="https://wa.me/2349021104515?text=Hi%20Nehemiah%2C%20I%20want%20a%20free%20automation%20check%20for%20my%20business">Chat on WhatsApp</a></div>
+<p class="note">Built for tours, clinics, hotels, salons, restaurants &amp; real estate.</p>
 </div>
-<div class="phone"><h4>Your Business · WhatsApp</h4>
-<div class="msg">Hi, are you open tomorrow? How much is delivery?<small>Customer · 11:42pm</small></div>
-<div class="msg me">Yes, we're open 9am–6pm. Delivery is available — share your location and I'll confirm the fee and book you in. ✅<small>Instant reply · seconds</small></div>
-<div class="msg">Great, booking confirmed please.<small>Customer</small></div>
-<div class="msg me">Done — you're booked. We'll send a reminder before your appointment.<small>Booking confirmed</small></div>
-</div></header>
 
-<section id="services"><h2>Pick what fits your business</h2><p class="sub">Plain language, clear options — you see the money earned and time saved before you choose.</p>
+<div class="phone"><div class="screen">
+<div class="status"><span>11:42</span><span>5G&nbsp;&nbsp;▰▰▰▱</span></div>
+<div class="wa-head"><div class="avatar">D</div>
+<div class="who"><b>Your Business</b><span>online</span></div>
+<svg viewBox="0 0 24 24"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+<svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+</div>
+<div class="chat">
+<div class="day"><span>TODAY</span></div>
+<div class="bubble in">Hi, are you open tomorrow? How much is delivery?<span class="meta">11:42 pm</span></div>
+<div class="bubble out">Yes, we're open 9am–6pm. Delivery is available — share your location and I'll confirm the fee and book you in.<span class="meta">11:42 pm <svg viewBox="0 0 18 12"><path d="M11.1.7 5.4 6.4 3.3 4.3 2 5.6l3.4 3.4L12.4 2zM16.4.7 10.7 6.4l-.9-.9-1.3 1.3 2.2 2.2L17.7 2z"/></svg></span></div>
+<div class="bubble in">Great, please book me for 10am.<span class="meta">11:43 pm</span></div>
+<div class="bubble out">Done — you're booked for 10am. We'll send a reminder before your appointment.<span class="meta">11:43 pm <svg viewBox="0 0 18 12"><path d="M11.1.7 5.4 6.4 3.3 4.3 2 5.6l3.4 3.4L12.4 2zM16.4.7 10.7 6.4l-.9-.9-1.3 1.3 2.2 2.2L17.7 2z"/></svg></span></div>
+<div class="clear"></div>
+</div>
+<div class="wa-input"><div class="field">Message
+<svg viewBox="0 0 24 24"><path d="M21.4 11.2 12.3 2.1a2 2 0 0 0-2.8 0L2 9.6a2 2 0 0 0 0 2.8l7.5 7.5a2 2 0 0 0 2.8 0l9.1-9.1a2 2 0 0 0 0-2.6zM7.5 8A1.5 1.5 0 1 1 9 6.5 1.5 1.5 0 0 1 7.5 8z"/></svg></div>
+<div class="mic"><svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg></div></div>
+</div></div>
+</header>
+
+<section class="features"><h2>What DeskBrim does for you</h2>
+<p class="sub">One assistant, set up around how your business actually works. You stay in control — prices and availability follow rules you set.</p>
 <div class="grid">
-<div class="card"><h3>💬 Instant replies</h3><p>Customers on WhatsApp and your website get answers in seconds — prices, opening hours, availability — even at 2am.</p><p class="gain">You gain: fewer lost customers, hours saved weekly.</p></div>
-<div class="card"><h3>📅 Automatic bookings + reminders</h3><p>Customers book themselves, get confirmations and reminders, and show up. No back-and-forth messages.</p><p class="gain">You gain: fuller calendar, fewer no-shows.</p></div>
-<div class="card"><h3>🔁 Follow-ups that bring people back</h3><p>People who asked but didn't buy get a friendly follow-up automatically. Happy customers get asked for reviews.</p><p class="gain">You gain: more sales from people who already found you.</p></div>
+<div class="card"><span class="k">Answer</span><h3>Replies in seconds, 24/7</h3><p>Hours, prices, availability, directions — answered instantly, in a tone that sounds like your business.</p></div>
+<div class="card"><span class="k">Book</span><h3>Bookings + reminders</h3><p>Customers book over WhatsApp. Confirmations and reminders go out automatically — fewer no-shows.</p></div>
+<div class="card"><span class="k">Follow up</span><h3>Brings people back</h3><p>Polite follow-ups to people who asked but didn't buy, and review requests to happy customers.</p></div>
 </div></section>
 
-<div class="proof" id="proof"><div class="eyebrow">Meet DeskBrim</div><h2>Your front desk, handled — by DeskBrim</h2>
-<p style="color:#cbd5e1;max-width:44rem">DeskBrim is our AI business assistant, built by Nehemiah Technologies. It sits on your WhatsApp and answers customers in seconds, so enquiries turn into bookings instead of going cold while you're busy, closed, or asleep.</p>
-<div class="grid">
-<div class="card"><h3>💬 Answers in seconds</h3><p>Opening hours, prices, availability, directions — DeskBrim replies instantly, day or night, in a friendly tone that sounds like your business.</p></div>
-<div class="card"><h3>📅 Books and reminds</h3><p>Customers book themselves over WhatsApp. Confirmations and reminders go out automatically, so fewer no-shows and no back-and-forth.</p></div>
-<div class="card"><h3>🔁 Follows up for you</h3><p>Someone asked but didn't buy? DeskBrim follows up politely. Happy customers get asked for reviews — repeat business on autopilot.</p></div>
-<div class="card"><h3>🧑‍💼 You stay in control</h3><p>Prices, quotes and availability follow rules you set. Anything sensitive is handed to you — DeskBrim never guesses with your money.</p></div>
-<div class="card"><h3>🏢 Built for your industry</h3><p>Tours, clinics, hotels, salons, restaurants, real estate — DeskBrim is multi-tenant, set up around how your business actually works.</p></div>
-<div class="card"><h3>📈 See every enquiry</h3><p>Every conversation is captured, so you can see what customers ask, what converts, and where money is leaking.</p></div>
-</div>
-<div class="cta"><a class="btn" href="https://wa.me/2349021104515?text=Hi%20Nehemiah%2C%20I%20want%20DeskBrim%20for%20my%20business">Get DeskBrim for My Business</a></div>
-</div>
+<section class="steps"><h2>How it works</h2>
+<ol>
+<li><b>Free 15-minute call</b>Where are you losing time or customers?</li>
+<li><b>Clear options</b>Simple choices, with the money and time each saves.</li>
+<li><b>We set it up</b>Tested with you, explained in plain language. Your accounts, your data.</li>
+</ol></section>
 
-<section><h2>How it works</h2>
-<ol><li><strong>Free 15-minute call</strong> — where are you losing time or customers?</li>
-<li><strong>Clear options</strong> — simple choices with the money and time each saves.</li>
-<li><strong>We build it</strong> — set up, tested with you, explained in plain language. You own your accounts and data.</li></ol>
-</section>
+<div class="final"><h2>Stop losing customers to slow replies.</h2>
+<p>Book a free call and see exactly what DeskBrim would save your business.</p>
+<div class="cta"><a class="btn" href="https://wa.me/2349021104515?text=Hi%20Nehemiah%2C%20I%20want%20to%20book%20a%20free%20automation%20call">Book a Free Call</a></div></div>
 
-<div class="final"><h2>Stop losing customers to slow replies.</h2><p class="sub" style="margin:auto">Book a free call and see exactly what automation would save your business.</p>
-<div class="cta" style="justify-content:center"><a class="btn" href="https://wa.me/2349021104515?text=Hi%20Nehemiah%2C%20I%20want%20to%20book%20a%20free%20automation%20call">Book a Free Call</a>
-<a class="btn alt" href="mailto:nehemiahandrew78@gmail.com?subject=Free%20automation%20call">Email instead</a></div></div>
-
-<footer>Nehemiah Technologies · Abuja, Nigeria · <a href="mailto:nehemiahandrew78@gmail.com">nehemiahandrew78@gmail.com</a> · +234 902 110 4515 · <a href="/">Meet Peace →</a></footer>
+<footer><span>Nehemiah Technologies · Abuja, Nigeria</span>
+<span><a href="mailto:nehemiahandrew78@gmail.com">nehemiahandrew78@gmail.com</a> · <a href="/">Meet Peace →</a></span></footer>
 </div></body></html>
